@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Array Assignments</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>JavaScript Array Assignments</h1>
+
+    <section class="container">
+        <h2>Search in an Array</h2>
+
+        <input type="text" id="searchInput" placeholder="Enter a name">
+        <button onclick="searchArray()">Search</button>
+
+        <div id="searchArray"></div>
+        <p id="searchMessage"></p>
+    </section>
+
+    <section class="container">
+        <h2>Filter Even and Odd Numbers</h2>
+
+        <input type="number" id="numberInput" placeholder="Enter a whole number">
+        <button onclick="addNumber()">Add Number</button>
+
+        <p id="numberMessage"></p>
+
+        <button onclick="showEven()">Show Even</button>
+        <button onclick="showOdd()">Show Odd</button>
+        <button onclick="clearNumbers()">Clear</button>
+
+        <h3>Original Array</h3>
+        <div id="originalArray"></div>
+
+        <h3>Even Numbers</h3>
+        <div id="evenArray"></div>
+
+        <h3>Odd Numbers</h3>
+        <div id="oddArray"></div>
+    </section>
+
+    <section class="container">
+        <h2>Sort Names Alphabetically</h2>
+
+        <input type="text" id="nameInput" placeholder="Enter a name">
+        <button onclick="addName()">Add Name</button>
+        <button onclick="sortNames()">Sort</button>
+        <button onclick="resetNames()">Reset</button>
+
+        <h3>Names List</h3>
+        <div id="nameList"></div>
+
+        <h3>After Sorting</h3>
+        <div id="sortedArray"></div>
+
+        <p id="nameMessage"></p>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
